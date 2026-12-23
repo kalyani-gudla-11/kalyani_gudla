@@ -1,0 +1,95 @@
+Write the code for a responsive personal portfolio website using only HTML, CSS, and vanilla JavaScript.
+
+How to give me the code:
+Write the code directly in your chat reply. Do not create, attach, or give downloadable files.
+Use 3 separate code blocks, in this order, each with its name above it: index.html, style.css, script.js
+Give the complete code in each block. Do not shorten it or write "rest of the code here".
+Link style.css and script.js correctly inside index.html
+
+My details:
+Name: Gudla Kalyani
+Role: Frontend Developer 
+About: i am interested in learning java
+Skills: HTML, CSS, JavaScript, Python.
+Projects:
+  1. Medisync -Medi-Sync is a healthcare management system for managing patients, doctors, and hospital operations efficiently. - https://github.com/kalyani-gudla-11/Medi-Sync**?utm_source=chatgpt.com
+  
+Email: kalyanigudla1711@gmail.com
+LinkedIn: https://www.linkedin.com/in/kalyani-gudla-15b3aa417?utm_source=share_via&utm_content=profile&utm_medium=member_android
+GitHub: https://github.com/kalyani-gudla-11
+Photo: photo.jpg 
+
+Design style:
+It should feel like a premium magazine, designed by a human designer, not a template
+Light mode: warm ivory background #F6F1E7, deep green-black text #17211C, one accent color, burnt orange #B8431F
+Dark mode: background #121815, text #EFE9DC, accent #E8814F
+Fonts from Google Fonts: "Fraunces" for headings, "Instrument Sans" for body text
+Very large name in the hero, left aligned, with my photo on the right as a tall rectangle, slightly overlapping the next section
+Uneven, editorial layout with generous empty space; do not center everything
+Projects: large full-width rows with a big title, description, and link, separated by thin lines
+Skills: a simple grouped text list, with no progress bars or percentages
+Contact: one big closing line with my email as a large link
+Small details: accent underline that slides in on link hover, smooth theme change
+
+Do NOT use:
+Purple or blue gradients, gradient text, glowing effects, or glass cards
+Rows of identical rounded cards with shadows
+Emojis or icons as decoration
+Typing animation, floating shapes, or particles
+Generic lines like "Passionate developer" or "Turning ideas into reality"
+Invented projects, numbers, testimonials, or links
+
+Requirements:
+Sections: Hero, About, Skills, Projects, Contact
+Sticky navbar with smooth scrolling
+Dark/light mode toggle that remembers my choice
+Works well on mobile, with no sideways scrolling
+One simple fade-in on scroll, turned off for users who prefer reduced motion
+Readable contrast and visible keyboard focus
+No external frameworks (Google Fonts is allowed)
+
+
+yml File:
+
+name: Deploy Portfolio to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+name: Checkout
+        uses: actions/checkout@v4
+
+name: Setup Pages
+        uses: actions/configure-pages@v5
+
+name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+
+name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+Want to build your own developer portfolio and host it online for ₹0 lifetime without paying for expensive servers or monthly hosting plans? In this full tutorial, I walk you through how to create a clean portfolio website and automatically deploy it for free using GitHub Actions and GitHub Pages—no credit card required.
+Whether you are a college student preparing for placements, a fresher building your resume, or a developer looking to showcase your projects, having a live portfolio website makes a massive difference. By the end of this video, your static website will be live on the internet and will automatically update every single time you push new code to GitHub.
+
+
